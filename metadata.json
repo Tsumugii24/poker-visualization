@@ -1,0 +1,5 @@
+{
+  "name": "PokerGTO AI",
+  "description": "Interactive Texas Hold'em GTO strategy trainer with AI-powered hand analysis and visualization.",
+  "requestFramePermissions": []
+}
